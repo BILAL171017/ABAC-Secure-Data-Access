@@ -1,0 +1,19 @@
+2026-12-08 21:25:55,934 | User: admin | Resource: sales | Action: read | Decision: ALLOW | Reason: Access granted by ABAC policy
+2026-12-08 21:29:34,700 | User: admin | Resource: sales | Action: read | Decision: ALLOW | Reason: Access granted by ABAC policy
+2026-12-08 21:30:21,575 | User: analyst | Resource: sales | Action: read | Decision: ALLOW | Reason: Access granted by ABAC policy
+2026-12-08 21:31:05,231 | User: partner | Resource: sales | Action: read | Decision: DENY | Reason: Access denied by ABAC policy
+2026-12-08 21:31:40,364 | User: admin | Resource: sales | Action: write | Decision: ALLOW | Reason: Access granted by ABAC policy
+2026-12-08 21:32:12,901 | User: analyst | Resource: sales | Action: write | Decision: DENY | Reason: Access denied by ABAC policy
+2026-12-08 21:35:22,738 | User: analyst | Resource: employees | Action: read | Decision: DENY | Reason: Access denied by ABAC policy
+2026-12-08 21:36:08,964 | User: admin | Resource: employees | Action: read | Decision: ALLOW | Reason: Access granted by ABAC policy
+2026-12-08 21:37:19,227 | User: partner | Resource: analytics | Action: read | Decision: ALLOW | Reason: Access granted by ABAC policy
+2026-12-08 21:43:20,726 | User: admin | Resource: sales | Action: read | Decision: ALLOW | Reason: Access granted by ABAC policy
+2026-12-08 21:45:25,474 | User: admin | Resource: sales | Action: read | Decision: ALLOW | Reason: Read permission granted
+2026-12-08 21:46:40,206 | User: partner | Resource: analytics | Action: read | Decision: ALLOW | Reason: Read permission granted
+2026-12-08 21:49:11,997 | User: admin | Resource: sales | Action: read | Decision: ALLOW | Reason: Read permission granted
+2026-12-08 21:50:07,608 | User: analyst | Resource: employees | Action: read | Decision: DENY | Reason: Insufficient clearance
+2026-12-08 21:50:52,049 | User: partner | Resource: analytics | Action: read | Decision: ALLOW | Reason: Read permission granted
+2026-12-08 21:59:10,293 | User: admin | Resource: sales | Action: read | Decision: ALLOW | Reason: Read permission granted
+2026-12-08 22:00:10,547 | User: analyst | Resource: employees | Action: read | Decision: DENY | Reason: Insufficient clearance
+2026-12-08 22:02:34,098 | User: admin | Resource: sales | Action: write | Decision: ALLOW | Reason: Write permission granted
+2026-12-08 22:07:10,389 | User: analyst | Resource: sales | Action: write | Decision: DENY | Reason: Action not permitted

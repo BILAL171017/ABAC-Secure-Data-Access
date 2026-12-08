@@ -1,0 +1,20 @@
+
+{
+    "clearance_levels": {
+        "low": 1,
+        "medium": 2,
+        "high": 3
+    },
+
+    "environment": {
+        "allowed_time": "business_hours",
+        "allowed_location": "office"
+    },
+
+    "actions": {
+        "read": ["low", "medium", "high"],
+        "write": ["high"]
+    },
+
+    "default_effect": "deny"
+}
